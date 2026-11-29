@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Exact time-expanded MILP (GLPK, 60 s solver limit) versus local-repair A* on the identical repair sub-problems captured at CR-CFR alarms.}
+\label{tab:table10_milp}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ll}
+\toprule
+Statistic & Value \\
+\midrule
+Sub-problems & 40 \\
+Mean affected trains & 2.65 \\
+Mean binary variables & 23677 \\
+A* CPU mean / max (ms) & 1.55 / 11.67 \\
+MILP CPU mean / median / max (ms) & 10918 / 716 / 116371 \\
+MILP status & optimal: 36; no-solution(TL): 4 \\
+MILP solutions valid under exact multi-wagon kinematics & 61.1\% \\
+Mean gap of A* to MILP objective & 31.84\% \\
+\bottomrule
+\end{tabular}}
+\end{table}

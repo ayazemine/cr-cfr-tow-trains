@@ -1,0 +1,88 @@
+{
+  "createdAt": "2026-11-26T02:23:13.118Z",
+  "rule": {
+    "detector": {
+      "candidates": [
+        "propA",
+        "propB"
+      ],
+      "constraint": "per-step FPR on attack-free calibration runs <= target",
+      "primary": "event-level detection rate on stealthy attacks (replay + adaptive), pooled over pilot configs",
+      "tieTolerance": 0.03,
+      "secondary": "mean detection latency (s), lower is better",
+      "tertiary": "false alarms per hour, lower is better"
+    },
+    "response": {
+      "candidates": [
+        "crcfr_a",
+        "crcfr_c",
+        "crcfr_d"
+      ],
+      "detectorUsed": "selected detector",
+      "primary": "fraction of runs with >= 1 physical deadlock under the replay attack, lower is better",
+      "tieTolerance": 0.03,
+      "secondary": "mean total JIT tardiness (s), lower is better",
+      "tertiary": "mean response CPU time (ms), lower is better"
+    }
+  },
+  "nScenarios": 30,
+  "detector": {
+    "selected": "propA",
+    "rows": [
+      {
+        "variant": "propA",
+        "detRate": 0.8166666666666667,
+        "meanLatency": 7.510204081632653,
+        "faPerHour": 8.308168225675775,
+        "nEvents": 60
+      },
+      {
+        "variant": "propB",
+        "detRate": 0.7666666666666667,
+        "meanLatency": 10.630434782608695,
+        "faPerHour": 1.811887751344185,
+        "nEvents": 60
+      }
+    ]
+  },
+  "response": {
+    "selected": "crcfr_a",
+    "rows": [
+      {
+        "variant": "crcfr_a",
+        "deadlockRate": 0.13333333333333333,
+        "meanTardiness": 376.93333333333334,
+        "meanCpuMs": 16.69590666666667,
+        "n": 30
+      },
+      {
+        "variant": "crcfr_c",
+        "deadlockRate": 0.4,
+        "meanTardiness": 554.1,
+        "meanCpuMs": 33.92388666666667,
+        "n": 30
+      },
+      {
+        "variant": "crcfr_d",
+        "deadlockRate": 0.16666666666666666,
+        "meanTardiness": 514.3333333333334,
+        "meanCpuMs": 43.986149999999995,
+        "n": 30
+      },
+      {
+        "variant": "undefended",
+        "deadlockRate": 1,
+        "meanTardiness": 1408.8666666666666,
+        "meanCpuMs": 0,
+        "n": 30
+      },
+      {
+        "variant": "estop",
+        "deadlockRate": 0.1,
+        "meanTardiness": 862.7333333333333,
+        "meanCpuMs": 0,
+        "n": 30
+      }
+    ]
+  }
+}

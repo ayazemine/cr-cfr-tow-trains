@@ -1,0 +1,29 @@
+{
+  "configs": [
+    { "layout": "LAY-A", "K": 4, "L": 2 },
+    { "layout": "LAY-A", "K": 6, "L": 2 },
+    { "layout": "LAY-A", "K": 8, "L": 3 },
+    { "layout": "LAY-A", "K": 10, "L": 3 },
+    { "layout": "LAY-B", "K": 8, "L": 3 },
+    { "layout": "LAY-B", "K": 12, "L": 3 },
+    { "layout": "LAY-B", "K": 15, "L": 4 },
+    { "layout": "LAY-C", "K": 6, "L": 3 },
+    { "layout": "LAY-C", "K": 10, "L": 3 }
+  ],
+  "pilotConfigs": [
+    { "layout": "LAY-A", "K": 8, "L": 3 },
+    { "layout": "LAY-B", "K": 12, "L": 3 },
+    { "layout": "LAY-C", "K": 10, "L": 3 }
+  ],
+  "mainSet": "main2",
+  "nCalibPerConfig": 6,
+  "nPilotPerConfig": 10,
+  "nMainPerConfig": 30,
+  "fprTarget": 0.002,
+  "attackTypes": ["random", "temporal", "replay", "adaptive"],
+  "attackerCandidates": 8,
+  "hClear": 30,
+  "rManual": 180,
+  "timeStep_s": 1,
+  "pixel_m": 1.5
+}

@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\caption{Routing sensitivity (3 configurations $\times$ 30 main seeds, replay attack): alarm-threshold multiplier, Proposition-1 entry closure, and verification time H\_clear.}
+\label{tab:table9_routing_sensitivity}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Study & Setting & Strategy & Tardiness (s) & Deadlock & Alarms & False alarms & CPU (ms) \\
+\midrule
+threshold & 0.5 & Detector + plant-wide E-stop & 8028 & 4\% & 67.89 & 67.29 & 0.0 \\
+threshold & 0.5 & CR-CFR (proposed) & 1150 & 3\% & 17.72 & 17.07 & 307.9 \\
+threshold & 0.75 & Detector + plant-wide E-stop & 1405 & 2\% & 5.22 & 4.39 & 0.0 \\
+threshold & 0.75 & CR-CFR (proposed) & 550 & 8\% & 3.99 & 3.16 & 67.5 \\
+threshold & 1 & Detector + plant-wide E-stop & 864 & 4\% & 2.83 & 1.98 & 0.0 \\
+threshold & 1 & CR-CFR (proposed) & 441 & 10\% & 2.41 & 1.57 & 43.1 \\
+threshold & 1.5 & Detector + plant-wide E-stop & 706 & 10\% & 1.93 & 1.08 & 0.0 \\
+threshold & 1.5 & CR-CFR (proposed) & 424 & 14\% & 1.69 & 0.82 & 40.1 \\
+threshold & 2 & Detector + plant-wide E-stop & 715 & 31\% & 0.91 & 0.16 & 0.0 \\
+threshold & 2 & CR-CFR (proposed) & 585 & 33\% & 0.83 & 0.08 & 19.0 \\
+entryClosure & on & CR-CFR (proposed) & 441 & 10\% & 2.41 & 1.57 & 42.8 \\
+entryClosure & off & CR-CFR (proposed) & 473 & 17\% & 2.33 & 1.49 & 37.5 \\
+hClear & 15 & Detector + plant-wide E-stop & 524 & 6\% & 2.54 & 1.69 & 0.0 \\
+hClear & 15 & CR-CFR (proposed) & 333 & 9\% & 2.19 & 1.36 & 22.8 \\
+hClear & 30 & Detector + plant-wide E-stop & 864 & 4\% & 2.83 & 1.98 & 0.0 \\
+hClear & 30 & CR-CFR (proposed) & 441 & 10\% & 2.41 & 1.57 & 43.3 \\
+hClear & 60 & Detector + plant-wide E-stop & 1666 & 4\% & 3.49 & 2.66 & 0.0 \\
+hClear & 60 & CR-CFR (proposed) & 739 & 18\% & 2.71 & 1.86 & 107.6 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,18 @@
+{
+  "detector": {
+    "candidates": ["propA", "propB"],
+    "constraint": "per-step FPR on attack-free calibration runs <= target",
+    "primary": "event-level detection rate on stealthy attacks (replay + adaptive), pooled over pilot configs",
+    "tieTolerance": 0.03,
+    "secondary": "mean detection latency (s), lower is better",
+    "tertiary": "false alarms per hour, lower is better"
+  },
+  "response": {
+    "candidates": ["crcfr_a", "crcfr_c", "crcfr_d"],
+    "detectorUsed": "selected detector",
+    "primary": "fraction of runs with >= 1 physical deadlock under the replay attack, lower is better",
+    "tieTolerance": 0.03,
+    "secondary": "mean total JIT tardiness (s), lower is better",
+    "tertiary": "mean response CPU time (ms), lower is better"
+  }
+}

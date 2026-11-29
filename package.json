@@ -1,0 +1,25 @@
+{
+  "name": "cr-cfr-tow-train-routing",
+  "version": "2.0.0",
+  "private": false,
+  "description": "CR-CFR: Cyber-Resilient Conflict-Free Routing of Autonomous Tow Trains in Narrow Aisles under False Data Injection Attacks",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/",
+    "validate": "node experiments/00_validate_nominal.js",
+    "calibrate": "node experiments/01_calibrate.js",
+    "pilot": "node experiments/02_pilot_variants.js",
+    "main:detection": "node experiments/03_main_detection.js",
+    "main:routing": "node experiments/04_main_routing.js",
+    "ablation": "node experiments/05_ablation_sensitivity.js",
+    "milp": "node experiments/06_milp_scalability.js",
+    "figures": "node experiments/07_figures.js",
+    "tables": "node experiments/08_tables.js",
+    "consistency": "node tools/check_consistency.js",
+    "reproduce:all": "npm run validate && npm run calibrate && npm run pilot && npm run main:detection && npm run main:routing && npm run ablation && npm run milp && npm run figures && npm run tables && npm run consistency"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "glpk.js": "^5.0.0"
+  }
+}

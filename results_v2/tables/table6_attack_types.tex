@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\caption{Routing outcomes pooled over configurations for the replay, adaptive (landmark/LiDAR-aware) and two-train replay attacks.}
+\label{tab:table6_attack_types}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Attack & Strategy & #Configs & Tardiness (s) & Deadlock & False alarms & CPU (ms) \\
+\midrule
+replay & Undefended (Gündüz Mengübaş et al., 2025a,b) & 9 & 1150 & 91\% & 0.00 & 0.0 \\
+replay & Detector + plant-wide E-stop & 9 & 749 & 9\% & 1.62 & 0.0 \\
+replay & KF $\chi^2$ + single-cell quarantine & 9 & 604 & 38\% & 1.38 & 35.4 \\
+replay & Detector + full-fleet SA replan & 9 & 389 & 13\% & 1.20 & 193.3 \\
+replay & CR-CFR (proposed) & 9 & 399 & 12\% & 1.30 & 44.4 \\
+adaptive & Undefended (Gündüz Mengübaş et al., 2025a,b) & 9 & 320 & 19\% & 0.00 & 0.0 \\
+adaptive & Detector + plant-wide E-stop & 9 & 610 & 6\% & 1.44 & 0.0 \\
+adaptive & KF $\chi^2$ + single-cell quarantine & 9 & 358 & 13\% & 1.60 & 18.9 \\
+adaptive & Detector + full-fleet SA replan & 9 & 335 & 9\% & 1.19 & 149.1 \\
+adaptive & CR-CFR (proposed) & 9 & 350 & 10\% & 1.21 & 23.6 \\
+replay (B\_att=2) & Undefended (Gündüz Mengübaş et al., 2025a,b) & 2 & 1481 & 87\% & 0.00 & 0.0 \\
+replay (B\_att=2) & Detector + plant-wide E-stop & 2 & 1023 & 3\% & 2.12 & 0.0 \\
+replay (B\_att=2) & KF $\chi^2$ + single-cell quarantine & 2 & 1000 & 53\% & 1.35 & 68.1 \\
+replay (B\_att=2) & Detector + full-fleet SA replan & 2 & 525 & 7\% & 1.87 & 399.3 \\
+replay (B\_att=2) & CR-CFR (proposed) & 2 & 573 & 10\% & 1.70 & 69.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

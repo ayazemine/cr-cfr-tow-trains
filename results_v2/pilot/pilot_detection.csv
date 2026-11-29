@@ -1,0 +1,3 @@
+variant,detRate,meanLatency,faPerHour,nEvents
+propA,0.816667,7.510204,8.308168,60
+propB,0.766667,10.630435,1.811888,60

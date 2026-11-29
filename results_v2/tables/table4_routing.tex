@@ -1,0 +1,85 @@
+\begin{table}[htbp]
+\centering
+\caption{Closed-loop routing resilience under the stealthy replay attack (B\_att = 1, best-of-8 attacker), 30 paired runs per configuration. Tardiness: mean $\pm$ SD (s) and 95\% bootstrap CI; deadlock = runs with $\geq$ 1 physical deadlock; CPU = response computation per run (ms).}
+\label{tab:table4_routing}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Config & Strategy & Tardiness (s) & 95\% CI & Deadlock & Deadlocked trains & Alarms & False alarms & Deliveries/h & CPU (ms) \\
+\midrule
+LAY-A-K4-L2 & Attack-free reference & 4 $\pm$ 6 & [2, 6] & 0\% & 0.00 & 0.0 & 0.0 & 329 & 0.0 \\
+LAY-A-K4-L2 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 469 $\pm$ 234 & [379, 551] & 83\% & 1.70 & 0.0 & 0.0 & 124 & 0.0 \\
+LAY-A-K4-L2 & Detector + plant-wide E-stop & 220 $\pm$ 182 & [156, 291] & 20\% & 0.43 & 1.1 & 0.3 & 204 & 0.0 \\
+LAY-A-K4-L2 & KF $\chi^2$ + single-cell quarantine & 217 $\pm$ 233 & [137, 302] & 30\% & 0.67 & 1.2 & 0.6 & 194 & 0.7 \\
+LAY-A-K4-L2 & Detector + full-fleet SA replan & 175 $\pm$ 205 & [106, 254] & 23\% & 0.50 & 0.9 & 0.2 & 226 & 6.8 \\
+LAY-A-K4-L2 & CR-CFR (proposed) & 177 $\pm$ 209 & [107, 257] & 23\% & 0.50 & 0.9 & 0.1 & 224 & 1.2 \\
+LAY-A-K4-L2 & CR-CFR-C (reach-set variant) & 200 $\pm$ 223 & [125, 288] & 30\% & 0.63 & 1.1 & 0.3 & 211 & 0.7 \\
+LAY-A-K4-L2 & CR-CFR-D (quarantine + local freeze) & 203 $\pm$ 238 & [124, 295] & 23\% & 0.57 & 1.2 & 0.4 & 215 & 1.2 \\
+LAY-A-K6-L2 & Attack-free reference & 14 $\pm$ 10 & [10, 18] & 0\% & 0.00 & 0.0 & 0.0 & 429 & 0.0 \\
+LAY-A-K6-L2 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 709 $\pm$ 333 & [593, 827] & 87\% & 1.87 & 0.0 & 0.0 & 166 & 0.0 \\
+LAY-A-K6-L2 & Detector + plant-wide E-stop & 417 $\pm$ 256 & [333, 516] & 10\% & 0.37 & 2.3 & 1.5 & 253 & 0.0 \\
+LAY-A-K6-L2 & KF $\chi^2$ + single-cell quarantine & 307 $\pm$ 311 & [201, 417] & 30\% & 0.70 & 1.8 & 1.2 & 274 & 5.6 \\
+LAY-A-K6-L2 & Detector + full-fleet SA replan & 231 $\pm$ 267 & [149, 336] & 13\% & 0.50 & 1.7 & 0.9 & 297 & 28.0 \\
+LAY-A-K6-L2 & CR-CFR (proposed) & 240 $\pm$ 265 & [157, 343] & 13\% & 0.50 & 1.8 & 1.0 & 290 & 5.1 \\
+LAY-A-K6-L2 & CR-CFR-C (reach-set variant) & 274 $\pm$ 321 & [169, 404] & 23\% & 0.80 & 1.7 & 0.9 & 284 & 5.7 \\
+LAY-A-K6-L2 & CR-CFR-D (quarantine + local freeze) & 274 $\pm$ 256 & [196, 375] & 13\% & 0.50 & 2.1 & 1.3 & 278 & 5.8 \\
+LAY-A-K8-L3 & Attack-free reference & 31 $\pm$ 18 & [25, 37] & 0\% & 0.00 & 0.0 & 0.0 & 507 & 0.0 \\
+LAY-A-K8-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 1163 $\pm$ 280 & [1061, 1258] & 100\% & 2.17 & 0.0 & 0.0 & 164 & 0.0 \\
+LAY-A-K8-L3 & Detector + plant-wide E-stop & 578 $\pm$ 346 & [458, 702] & 7\% & 0.43 & 2.2 & 1.3 & 303 & 0.0 \\
+LAY-A-K8-L3 & KF $\chi^2$ + single-cell quarantine & 532 $\pm$ 457 & [384, 697] & 37\% & 1.27 & 1.7 & 1.2 & 286 & 22.0 \\
+LAY-A-K8-L3 & Detector + full-fleet SA replan & 414 $\pm$ 370 & [291, 546] & 20\% & 1.00 & 2.0 & 1.1 & 324 & 164.8 \\
+LAY-A-K8-L3 & CR-CFR (proposed) & 428 $\pm$ 361 & [309, 557] & 17\% & 0.90 & 2.3 & 1.4 & 319 & 30.4 \\
+LAY-A-K8-L3 & CR-CFR-C (reach-set variant) & 526 $\pm$ 442 & [377, 696] & 40\% & 1.80 & 2.0 & 1.1 & 279 & 21.0 \\
+LAY-A-K8-L3 & CR-CFR-D (quarantine + local freeze) & 514 $\pm$ 349 & [399, 643] & 23\% & 1.10 & 2.3 & 1.4 & 289 & 6.9 \\
+LAY-A-K10-L3 & Attack-free reference & 56 $\pm$ 24 & [48, 65] & 0\% & 0.00 & 0.0 & 0.0 & 556 & 0.0 \\
+LAY-A-K10-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 1466 $\pm$ 388 & [1319, 1596] & 100\% & 2.03 & 0.0 & 0.0 & 208 & 0.0 \\
+LAY-A-K10-L3 & Detector + plant-wide E-stop & 867 $\pm$ 430 & [713, 1028] & 0\% & 0.00 & 2.9 & 2.0 & 336 & 0.0 \\
+LAY-A-K10-L3 & KF $\chi^2$ + single-cell quarantine & 854 $\pm$ 547 & [655, 1046] & 53\% & 3.20 & 2.0 & 1.2 & 277 & 51.3 \\
+LAY-A-K10-L3 & Detector + full-fleet SA replan & 409 $\pm$ 203 & [340, 483] & 7\% & 0.20 & 2.4 & 1.4 & 402 & 228.9 \\
+LAY-A-K10-L3 & CR-CFR (proposed) & 434 $\pm$ 175 & [373, 498] & 3\% & 0.07 & 2.9 & 2.0 & 382 & 59.2 \\
+LAY-A-K10-L3 & CR-CFR-C (reach-set variant) & 683 $\pm$ 547 & [492, 880] & 37\% & 2.40 & 2.3 & 1.3 & 307 & 51.4 \\
+LAY-A-K10-L3 & CR-CFR-D (quarantine + local freeze) & 544 $\pm$ 367 & [429, 682] & 3\% & 0.20 & 2.9 & 2.0 & 371 & 24.6 \\
+LAY-B-K8-L3 & Attack-free reference & 28 $\pm$ 16 & [23, 34] & 0\% & 0.00 & 0.0 & 0.0 & 453 & 0.0 \\
+LAY-B-K8-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 910 $\pm$ 396 & [770, 1044] & 90\% & 1.80 & 0.0 & 0.0 & 195 & 0.0 \\
+LAY-B-K8-L3 & Detector + plant-wide E-stop & 481 $\pm$ 268 & [392, 582] & 13\% & 0.40 & 1.8 & 1.0 & 299 & 0.0 \\
+LAY-B-K8-L3 & KF $\chi^2$ + single-cell quarantine & 494 $\pm$ 436 & [343, 646] & 47\% & 1.20 & 1.6 & 0.9 & 278 & 5.5 \\
+LAY-B-K8-L3 & Detector + full-fleet SA replan & 287 $\pm$ 290 & [193, 400] & 13\% & 0.43 & 1.7 & 0.9 & 345 & 48.1 \\
+LAY-B-K8-L3 & CR-CFR (proposed) & 290 $\pm$ 291 & [195, 405] & 13\% & 0.43 & 1.7 & 0.9 & 343 & 8.6 \\
+LAY-B-K8-L3 & CR-CFR-C (reach-set variant) & 496 $\pm$ 412 & [366, 650] & 47\% & 1.70 & 1.9 & 1.1 & 274 & 7.9 \\
+LAY-B-K8-L3 & CR-CFR-D (quarantine + local freeze) & 362 $\pm$ 348 & [243, 495] & 20\% & 0.63 & 1.8 & 1.1 & 325 & 11.8 \\
+LAY-B-K12-L3 & Attack-free reference & 76 $\pm$ 32 & [65, 88] & 0\% & 0.00 & 0.0 & 0.0 & 564 & 0.0 \\
+LAY-B-K12-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 1507 $\pm$ 596 & [1291, 1707] & 93\% & 2.03 & 0.0 & 0.0 & 259 & 0.0 \\
+LAY-B-K12-L3 & Detector + plant-wide E-stop & 1119 $\pm$ 794 & [874, 1415] & 3\% & 0.10 & 3.3 & 2.5 & 356 & 0.0 \\
+LAY-B-K12-L3 & KF $\chi^2$ + single-cell quarantine & 741 $\pm$ 579 & [539, 958] & 40\% & 2.07 & 2.5 & 1.9 & 350 & 55.4 \\
+LAY-B-K12-L3 & Detector + full-fleet SA replan & 489 $\pm$ 403 & [366, 650] & 10\% & 0.53 & 2.8 & 1.9 & 427 & 435.6 \\
+LAY-B-K12-L3 & CR-CFR (proposed) & 430 $\pm$ 195 & [362, 502] & 3\% & 0.10 & 2.6 & 1.7 & 439 & 67.4 \\
+LAY-B-K12-L3 & CR-CFR-C (reach-set variant) & 637 $\pm$ 488 & [473, 826] & 40\% & 1.87 & 2.3 & 1.4 & 359 & 21.3 \\
+LAY-B-K12-L3 & CR-CFR-D (quarantine + local freeze) & 558 $\pm$ 313 & [458, 674] & 10\% & 0.40 & 3.0 & 2.1 & 399 & 31.1 \\
+LAY-B-K15-L4 & Attack-free reference & 226 $\pm$ 254 & [169, 328] & 3\% & 0.10 & 0.0 & 0.0 & 581 & 0.0 \\
+LAY-B-K15-L4 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 2070 $\pm$ 765 & [1800, 2347] & 90\% & 2.17 & 0.0 & 0.0 & 302 & 0.0 \\
+LAY-B-K15-L4 & Detector + plant-wide E-stop & 1847 $\pm$ 747 & [1598, 2132] & 13\% & 1.20 & 4.0 & 3.2 & 327 & 0.0 \\
+LAY-B-K15-L4 & KF $\chi^2$ + single-cell quarantine & 1406 $\pm$ 730 & [1161, 1662] & 53\% & 3.60 & 3.2 & 2.5 & 319 & 122.2 \\
+LAY-B-K15-L4 & Detector + full-fleet SA replan & 914 $\pm$ 531 & [735, 1125] & 10\% & 0.70 & 3.2 & 2.3 & 424 & 633.9 \\
+LAY-B-K15-L4 & CR-CFR (proposed) & 929 $\pm$ 587 & [737, 1162] & 13\% & 0.83 & 3.3 & 2.5 & 423 & 186.3 \\
+LAY-B-K15-L4 & CR-CFR-C (reach-set variant) & 1025 $\pm$ 734 & [782, 1312] & 20\% & 1.67 & 3.2 & 2.4 & 406 & 128.8 \\
+LAY-B-K15-L4 & CR-CFR-D (quarantine + local freeze) & 1211 $\pm$ 703 & [979, 1483] & 23\% & 1.93 & 3.5 & 2.6 & 375 & 104.1 \\
+LAY-C-K6-L3 & Attack-free reference & 19 $\pm$ 17 & [14, 25] & 0\% & 0.00 & 0.0 & 0.0 & 377 & 0.0 \\
+LAY-C-K6-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 648 $\pm$ 375 & [507, 776] & 80\% & 1.63 & 0.0 & 0.0 & 168 & 0.0 \\
+LAY-C-K6-L3 & Detector + plant-wide E-stop & 323 $\pm$ 218 & [250, 402] & 7\% & 0.30 & 1.6 & 0.7 & 253 & 0.0 \\
+LAY-C-K6-L3 & KF $\chi^2$ + single-cell quarantine & 307 $\pm$ 268 & [216, 407] & 30\% & 0.83 & 1.8 & 1.1 & 236 & 4.3 \\
+LAY-C-K6-L3 & Detector + full-fleet SA replan & 182 $\pm$ 191 & [119, 255] & 10\% & 0.37 & 1.4 & 0.5 & 283 & 54.3 \\
+LAY-C-K6-L3 & CR-CFR (proposed) & 195 $\pm$ 191 & [129, 265] & 10\% & 0.37 & 1.4 & 0.5 & 278 & 12.6 \\
+LAY-C-K6-L3 & CR-CFR-C (reach-set variant) & 254 $\pm$ 252 & [169, 346] & 27\% & 0.80 & 1.3 & 0.4 & 248 & 2.7 \\
+LAY-C-K6-L3 & CR-CFR-D (quarantine + local freeze) & 208 $\pm$ 215 & [138, 291] & 10\% & 0.37 & 1.4 & 0.5 & 273 & 10.1 \\
+LAY-C-K10-L3 & Attack-free reference & 58 $\pm$ 33 & [46, 69] & 0\% & 0.00 & 0.0 & 0.0 & 516 & 0.0 \\
+LAY-C-K10-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 1405 $\pm$ 429 & [1248, 1557] & 100\% & 2.20 & 0.0 & 0.0 & 200 & 0.0 \\
+LAY-C-K10-L3 & Detector + plant-wide E-stop & 894 $\pm$ 464 & [739, 1071] & 3\% & 0.17 & 3.0 & 2.2 & 313 & 0.0 \\
+LAY-C-K10-L3 & KF $\chi^2$ + single-cell quarantine & 573 $\pm$ 570 & [388, 782] & 23\% & 1.23 & 2.6 & 1.8 & 339 & 51.9 \\
+LAY-C-K10-L3 & Detector + full-fleet SA replan & 403 $\pm$ 327 & [302, 531] & 7\% & 0.40 & 2.4 & 1.6 & 378 & 139.7 \\
+LAY-C-K10-L3 & CR-CFR (proposed) & 464 $\pm$ 342 & [361, 592] & 10\% & 0.50 & 2.4 & 1.6 & 360 & 28.5 \\
+LAY-C-K10-L3 & CR-CFR-C (reach-set variant) & 457 $\pm$ 403 & [328, 615] & 23\% & 0.97 & 2.1 & 1.3 & 349 & 12.3 \\
+LAY-C-K10-L3 & CR-CFR-D (quarantine + local freeze) & 535 $\pm$ 323 & [429, 657] & 10\% & 0.43 & 2.5 & 1.8 & 346 & 16.9 \\
+\bottomrule
+\end{tabular}}
+\end{table}

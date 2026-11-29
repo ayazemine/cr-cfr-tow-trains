@@ -1,0 +1,49 @@
+\begin{table}[htbp]
+\centering
+\caption{Paired comparison of CR-CFR against each baseline (stealthy replay, B\_att = 1): Wilcoxon signed-rank on total tardiness with Holm correction within each configuration, Cliff's δ (negative favours CR-CFR), paired-bootstrap 95\% CI of the mean difference, exact McNemar test on deadlock occurrence.}
+\label{tab:table5_routing_stats}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Config & Baseline & CR-CFR (s) & Baseline (s) & Change & Diff. 95\% CI & p (Holm) & Cliff's δ & Deadlock & p (McNemar) \\
+\midrule
+LAY-A-K4-L2 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 177 & 469 & -62.3\% & [-394, -187] & 0.001 & -0.52 (large) & 23\% vs 83\% & $<$0.001 \\
+LAY-A-K4-L2 & Detector + plant-wide E-stop & 177 & 220 & -19.7\% & [-73, -10] & $<$0.001 & -0.46 (medium) & 23\% vs 20\% & 1.000 \\
+LAY-A-K4-L2 & KF $\chi^2$ + single-cell quarantine & 177 & 217 & -18.7\% & [-146, 71] & 1.000 & -0.14 (negligible) & 23\% vs 30\% & 0.754 \\
+LAY-A-K4-L2 & Detector + full-fleet SA replan & 177 & 175 & 1.0\% & [-5, 9] & 1.000 & 0.03 (negligible) & 23\% vs 23\% & 1.000 \\
+LAY-A-K6-L2 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 240 & 709 & -66.1\% & [-613, -335] & $<$0.001 & -0.62 (large) & 13\% vs 87\% & $<$0.001 \\
+LAY-A-K6-L2 & Detector + plant-wide E-stop & 240 & 417 & -42.4\% & [-256, -95] & $<$0.001 & -0.60 (large) & 13\% vs 10\% & 1.000 \\
+LAY-A-K6-L2 & KF $\chi^2$ + single-cell quarantine & 240 & 307 & -21.8\% & [-211, 70] & 0.954 & -0.03 (negligible) & 13\% vs 30\% & 0.180 \\
+LAY-A-K6-L2 & Detector + full-fleet SA replan & 240 & 231 & 3.8\% & [-3, 25] & 0.826 & 0.08 (negligible) & 13\% vs 13\% & 1.000 \\
+LAY-A-K8-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 428 & 1163 & -63.2\% & [-865, -593] & $<$0.001 & -0.83 (large) & 17\% vs 100\% & $<$0.001 \\
+LAY-A-K8-L3 & Detector + plant-wide E-stop & 428 & 578 & -25.9\% & [-278, 2] & 0.076 & -0.37 (medium) & 17\% vs 7\% & 0.250 \\
+LAY-A-K8-L3 & KF $\chi^2$ + single-cell quarantine & 428 & 532 & -19.6\% & [-261, 55] & 0.709 & -0.09 (negligible) & 17\% vs 37\% & 0.109 \\
+LAY-A-K8-L3 & Detector + full-fleet SA replan & 428 & 414 & 3.4\% & [-67, 69] & 0.076 & 0.06 (negligible) & 17\% vs 20\% & 1.000 \\
+LAY-A-K10-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 434 & 1466 & -70.4\% & [-1165, -881] & $<$0.001 & -0.97 (large) & 3\% vs 100\% & $<$0.001 \\
+LAY-A-K10-L3 & Detector + plant-wide E-stop & 434 & 867 & -49.9\% & [-592, -284] & $<$0.001 & -0.62 (large) & 3\% vs 0\% & 1.000 \\
+LAY-A-K10-L3 & KF $\chi^2$ + single-cell quarantine & 434 & 854 & -49.2\% & [-615, -218] & 0.011 & -0.34 (medium) & 3\% vs 53\% & $<$0.001 \\
+LAY-A-K10-L3 & Detector + full-fleet SA replan & 434 & 409 & 6.0\% & [-26, 79] & 0.486 & 0.14 (negligible) & 3\% vs 7\% & 1.000 \\
+LAY-B-K8-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 290 & 910 & -68.2\% & [-766, -471] & $<$0.001 & -0.69 (large) & 13\% vs 90\% & $<$0.001 \\
+LAY-B-K8-L3 & Detector + plant-wide E-stop & 290 & 481 & -39.7\% & [-240, -140] & $<$0.001 & -0.63 (large) & 13\% vs 13\% & 1.000 \\
+LAY-B-K8-L3 & KF $\chi^2$ + single-cell quarantine & 290 & 494 & -41.4\% & [-400, 2] & 0.149 & -0.23 (small) & 13\% vs 47\% & 0.031 \\
+LAY-B-K8-L3 & Detector + full-fleet SA replan & 290 & 287 & 1.1\% & [-14, 23] & 0.791 & 0.02 (negligible) & 13\% vs 13\% & 1.000 \\
+LAY-B-K12-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 430 & 1507 & -71.5\% & [-1277, -879] & $<$0.001 & -0.86 (large) & 3\% vs 93\% & $<$0.001 \\
+LAY-B-K12-L3 & Detector + plant-wide E-stop & 430 & 1119 & -61.6\% & [-989, -447] & $<$0.001 & -0.76 (large) & 3\% vs 3\% & 1.000 \\
+LAY-B-K12-L3 & KF $\chi^2$ + single-cell quarantine & 430 & 741 & -42.0\% & [-496, -132] & 0.041 & -0.21 (small) & 3\% vs 40\% & $<$0.001 \\
+LAY-B-K12-L3 & Detector + full-fleet SA replan & 430 & 489 & -12.1\% & [-207, 41] & 0.933 & 0.03 (negligible) & 3\% vs 10\% & 0.500 \\
+LAY-B-K15-L4 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 929 & 2070 & -55.1\% & [-1419, -843] & $<$0.001 & -0.68 (large) & 13\% vs 90\% & $<$0.001 \\
+LAY-B-K15-L4 & Detector + plant-wide E-stop & 929 & 1847 & -49.7\% & [-1217, -637] & $<$0.001 & -0.78 (large) & 13\% vs 13\% & 1.000 \\
+LAY-B-K15-L4 & KF $\chi^2$ + single-cell quarantine & 929 & 1406 & -33.9\% & [-771, -169] & 0.015 & -0.45 (medium) & 13\% vs 53\% & 0.002 \\
+LAY-B-K15-L4 & Detector + full-fleet SA replan & 929 & 914 & 1.7\% & [-86, 118] & 1.000 & -0.01 (negligible) & 13\% vs 10\% & 1.000 \\
+LAY-C-K6-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 195 & 648 & -70.0\% & [-588, -319] & $<$0.001 & -0.61 (large) & 10\% vs 80\% & $<$0.001 \\
+LAY-C-K6-L3 & Detector + plant-wide E-stop & 195 & 323 & -39.7\% & [-186, -82] & $<$0.001 & -0.54 (large) & 10\% vs 7\% & 1.000 \\
+LAY-C-K6-L3 & KF $\chi^2$ + single-cell quarantine & 195 & 307 & -36.6\% & [-219, -18] & 0.257 & -0.30 (small) & 10\% vs 30\% & 0.070 \\
+LAY-C-K6-L3 & Detector + full-fleet SA replan & 195 & 182 & 7.1\% & [0, 31] & 0.547 & 0.08 (negligible) & 10\% vs 10\% & 1.000 \\
+LAY-C-K10-L3 & Undefended (Gündüz Mengübaş et al., 2025a,b) & 464 & 1405 & -66.9\% & [-1118, -749] & $<$0.001 & -0.90 (large) & 10\% vs 100\% & $<$0.001 \\
+LAY-C-K10-L3 & Detector + plant-wide E-stop & 464 & 894 & -48.1\% & [-595, -283] & $<$0.001 & -0.62 (large) & 10\% vs 3\% & 0.500 \\
+LAY-C-K10-L3 & KF $\chi^2$ + single-cell quarantine & 464 & 573 & -19.0\% & [-317, 89] & 0.607 & 0.00 (negligible) & 10\% vs 23\% & 0.289 \\
+LAY-C-K10-L3 & Detector + full-fleet SA replan & 464 & 403 & 15.2\% & [-1, 134] & 0.325 & 0.15 (small) & 10\% vs 7\% & 1.000 \\
+\bottomrule
+\end{tabular}}
+\end{table}

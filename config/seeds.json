@@ -1,0 +1,6 @@
+{
+  "calibration": { "from": 1, "to": 200 },
+  "pilot": { "from": 201, "to": 300 },
+  "main": { "from": 1001, "to": 1300 },
+  "main2": { "from": 2001, "to": 2300 }
+}
