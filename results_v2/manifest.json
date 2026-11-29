@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-11-29T13:31:31.013Z",
+  "createdAt": "2026-11-29T13:42:25.152Z",
   "node": "v26.13.0",
   "checksPassed": 175,
   "files": [
@@ -87,6 +87,11 @@
       "path": "package.json",
       "bytes": 1161,
       "sha256": "b3e6dbcc3d3029f242081d40f1a790a07d1b53fc084bc5df221881490b2c8a11"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2537,
+      "sha256": "2221a298c5871f6d2ea4d396ca495fd289240e23ce8a55b981def3226f65a07b"
     },
     {
       "path": "results_v2/ablation/detector_components.csv",
@@ -250,8 +255,8 @@
     },
     {
       "path": "results_v2/manifest.json",
-      "bytes": 16218,
-      "sha256": "f27f5db079504b176ff749db3468bd147d8f39d20ae954ae37e3c72b6f36000d"
+      "bytes": 14512,
+      "sha256": "8fa4bad7647489a2c88408616cc797220014bcb83c27c0bf6e94dd5e244e4b92"
     },
     {
       "path": "results_v2/milp/milp_vs_astar.csv",
